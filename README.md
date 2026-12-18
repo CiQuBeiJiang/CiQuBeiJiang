@@ -57,22 +57,6 @@ class XavierYang:
 </td>
 <td width="50%" valign="top">
 
-**🪴 [关系园丁 · Relationship Garden](https://github.com/CiQuBeiJiang/Relationship_Garden)**<br>
-把社交关系当成一座花园：用指数衰减算出每段关系的“灌溉指数”，提醒你联系快要疏远的人。<br>
-<sub>`React` `FastAPI` `SQLite`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🎂 [生日小游戏 · Birthday Game](https://github.com/CiQuBeiJiang/Birthday_Game)**<br>
-给好朋友做的 2D 叙事小游戏。<br>
-<sub>`Godot` `GDScript`</sub>
-
-</td>
-<td width="50%" valign="top">
-
 **🎓 [自适应辅导 · fyp-adaptive-tutor](https://github.com/CiQuBeiJiang/fyp-adaptive-tutor)**<br>
 毕业设计，进行中。<br>
 <sub>`Python`</sub>
